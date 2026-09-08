@@ -1,1 +1,1 @@
-Notes and scripts for CMD Labs
+Notes and scripts for ReGex Labs
