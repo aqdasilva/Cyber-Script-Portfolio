@@ -33,3 +33,8 @@ I learned in lab01 CMD, how to add a second new line to the txt file without del
  
 9/29/26:	REGEX
 In this lab I learned how to use regex more proficiently to search through many lines to find specific data. using certain regex commands.
+
+
+10/6/26:
+How regex is used in different logs
+Looked at in class assignments on logs with 401,200,403 codes.

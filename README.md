@@ -166,6 +166,47 @@ findstr /r "ing$" jokes.txt
 
 laughing 
 
- 
 
- 
+10/6/26:
+How regex is used in different logs
+2025-09-21 10:01:11 GET /index.html 200 192.168.1.10
+2025-09-21 10:01:15 POST /login 401 user=alice src=10.0.0.23
+2025-09-21 10:01:22 GET /images/logo.png 200 172.16.5.4
+2025-09-21 10:01:35 POST /login 200 user=bob src=192.168.1.11
+2025-09-21 10:01:50 GET /download/setup.exe 200 203.0.113.11
+2025-09-21 10:02:03 GET /admin 403 198.51.100.77
+2025-09-21 10:02:15 GET /profile 200 172.16.5.4
+2025-09-21 10:02:29 POST /login 401 user=carol src=203.0.113.11
+2025-09-21 10:02:45 GET /download/tools/agent.exe 200 198.51.100.77
+2025-09-21 10:03:01 GET /contact 200 10.0.0.23
+
+
+
+
+
+
+
+- 2025-09-21 10:01:15 POST /login 401 user=alice src=10.0.0.23
+2025-09-21 10:02:29 POST /login 401 user=carol src=203.0.113.11
+
+-users=alice, bob,carol
+
+-ipv4 = 192.168.1.10
+10.0.0.23
+172.16.5.4
+192.168.1.11
+203.0.113.11
+198.51.100.77
+172.16.5.4
+203.0.113.11
+198.51.100.77
+10.0.0.23
+
+-downloads: /download/setup.exe
+/download/tools/agent.exe
+
+1)401 means unauthorized
+2)alice and carol got 401, bob is good
+3)ipv4 to see if that ip address is in your domain directory as machine under your company
+4)could indicate malicious code trying to execute on your network
+5)rename it to something that your company may be familiar with so they wont second guess it.
