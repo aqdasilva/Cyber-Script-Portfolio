@@ -169,6 +169,8 @@ laughing
 
 10/6/26:
 How regex is used in different logs
+
+web.txt
 2025-09-21 10:01:11 GET /index.html 200 192.168.1.10
 2025-09-21 10:01:15 POST /login 401 user=alice src=10.0.0.23
 2025-09-21 10:01:22 GET /images/logo.png 200 172.16.5.4
@@ -210,3 +212,11 @@ How regex is used in different logs
 3)ipv4 to see if that ip address is in your domain directory as machine under your company
 4)could indicate malicious code trying to execute on your network
 5)rename it to something that your company may be familiar with so they wont second guess it.
+
+
+mail.txt
+1)if thier was a # after .org/com etc or special character inside before @
+2)ru and cn are enemies
+3)to see what legit domains and illegmate domains it came from
+4)changing a o to O or 0 e to 3 etc
+5)they are not a authorized user in this domain
