@@ -215,8 +215,45 @@ web.txt
 
 
 mail.txt
-1)if thier was a # after .org/com etc or special character inside before @
-2)ru and cn are enemies
-3)to see what legit domains and illegmate domains it came from
-4)changing a o to O or 0 e to 3 etc
-5)they are not a authorized user in this domain
+2025-09-21 11:10:01 from=<alice@example.com> to=<bob@example.org> status=sent
+2025-09-21 11:10:12 from=<carol@abc.com> to=<dave@example.org> status=deferred
+2025-09-21 11:10:25 from=<test@xyz.org> to=<support@example.net> status=sent
+2025-09-21 11:10:36 from=<hr@career.cn> to=<jobs@example.org> status=sent
+2025-09-21 11:10:49 from=<security@phish.ru> to=<randomuser@example.com> status=sent
+2025-09-21 11:11:03 from=<alerts@blue-team.example> to=<soc@example.org> status=sent
+
+1.
+bob@example.org
+dave@example.org
+support@example.net
+jobs@example.org
+randomuser@example.com
+soc@example.org
+<alice@example.com
+carol@abc.com
+test@xyz.org
+hr@career.cn
+security@phish.
+alerts@blue-team.example
+
+2.
+security@phish.ru
+hr@career.cn
+
+3.
+@example.org
+@example.org
+@example.net
+@example.org
+@example.com
+@example.org
+@phish.ru
+@career.cn
+
+
+Questions:
+Senders and Recipients
+Russia and China, known for cyber attacks
+Can see if email is real or not, look up the domain to see if it is a known malicious domain, determine if a department is being targeted,
+Different characters and languages
+The domain is being flagged as suspicious or blocked
