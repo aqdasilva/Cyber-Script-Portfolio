@@ -1,0 +1,13 @@
+System Triage Report
+Date:
+Tue, Dec  1, 2026  7:03:26 PM
+Disk Usage:
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git   65G   56G  9.5G  86% /
+Logged in users:
+Kernal information:
+MINGW64_NT-10.0-26100 EC2AMAZ-AI14V0E 3.6.10-710e5275.x86_64 2026-07-28 09:32 UTC x86_64 Msys
+Recent authentification failures (if auth.log is present):
+Jan 10 09:16:01 system sshd[1205]: Failed password for root from 203.0.113.5
+Jan 10 09:17:44 system sshd[1208]: Failed password for admin from 203.0.113.5
+Jan 10 09:20:12 system sshd[1215]: Failed password for unknown from 203.0.113.5

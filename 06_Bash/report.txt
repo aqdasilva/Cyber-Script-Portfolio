@@ -1,0 +1,11 @@
+System Triage Report
+Tue, Dec  1, 2026  6:51:04 PM
+MINGW64_NT-10.0-26100 EC2AMAZ-AI14V0E 3.6.10-710e5275.x86_64 2026-07-28 09:32 UTC x86_64 Msys
+Filesystem            Size  Used Avail Use% Mounted on
+C:/Program Files/Git   65G   56G  9.5G  86% /
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+     2042       1    2042       9312  cons0     197609 18:46:25 /usr/bin/bash
+     2174    2042    2174       4436  cons0     197609 18:52:04 /usr/bin/ps
+      PID    PPID    PGID     WINPID   TTY         UID    STIME COMMAND
+     2042       1    2042       9312  cons0     197609 18:46:25 /usr/bin/bash
+     2185    2042    2185       9592  cons0     197609 18:52:16 /usr/bin/ps
