@@ -1,7 +1,3 @@
-# Cyber-Script-Portfolio
-Intro to Cyber Scripting 502
-Fall 2026
-
 Cyber-Script-Portfolio
 
 My scripting and data-analysis lab work from the Cybersecurity and Justice master's program at Bridgewater State University.
@@ -68,6 +64,10 @@ How to Use This Repo
 Clone it:
 git clone https://github.com/aqdasilva/Cyber-Script-Portfolio.git
 Open a lab folder and read its README first. It lists the input files needed and how to run that lab.
+AI Use Statement
+
+All code in this repo was written by me. The README files, including this one and the README in each lab folder, were generated with AI (Claude, by Anthropic) from my own code. I gave the AI my scripts, and it wrote the documentation explaining what the code does, how it works and what tools it uses. I reviewed the READMEs for accuracy.
+
 About Me
 
-I'm aArmy veteran and software engineer working in the defense industry. I'm moving into cybersecurity, and this repo records the hands-on skills I'm building along the way.
+I'm a Army veteran and software engineer working in the defense industry. I'm moving into cybersecurity, and this repo records the hands-on skills I'm building along the way.
